@@ -167,8 +167,9 @@ podczas wykonywania potoku.
 | `uniq`     | wybór jednej połączonej sekwencji dla każdego ST (plik MSA)          |
 | `tree`     | drzewo neighbour joining i wykres liczby genomów dla każdego ST     |
 
-W odróżnieniu od wersji Snakemake, w wersji Nextflow wszystkie 
-sekwencje zapytań są przekazywane do programu BLAST w jednym pliku.
+W odróżnieniu od wersji Snakemake, w wersji Nextflow przeszukiwanie każdego genomu odbywa się z wykorzystaniem pliku queries.fna zawierającego reprezentatywne 
+sekwencje wszystkich poszukiwanych fragmentów 7 genów i częściowa agregacja plików po 
+etapie filtrowania wyników BLAST nie jest potrzebna. 
 
 Potok wykorzystuje typowanie statyczne Nextflow.
 
