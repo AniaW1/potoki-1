@@ -2,7 +2,7 @@
 
 Zautomatyzowany potok obliczeniowy, który dla złożeń genomów
 *S. aureus* określa typ sekwencji (ST) metodą MLST, a następnie buduje
-i wizualizuje drzewo filogenetyczne znalezionych ST. Potok został napisany w dwóch wersjach.
+i wizualizuje drzewo filogenetyczne znalezionych ST. Potok został napisany w dwóch wersjach. Pliki potrzebne do uruchomienia wersji Nextflow znajdują się w folderze nextflow/.
 
 ## Czym jest MLST?
 
