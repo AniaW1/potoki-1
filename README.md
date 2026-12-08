@@ -165,7 +165,7 @@ podczas wykonywania potoku.
 | `mlst`     | przypisanie numerów alleli i ST (baza PubMLST); `-1` gdy brak ST     |
 | `mergeres` | połączenie wyników wszystkich genomów w jedną tabelę                |
 | `uniq`     | wybór jednej połączonej sekwencji dla każdego ST (plik MSA)          |
-| `tree`     | drzewo neighbour joining i wykres liczby genomów dla każdego ST     |
+| `tree`     | drzewo neighbour joining w formacie Newick i jako png                |
 
 W odróżnieniu od wersji Snakemake, w wersji Nextflow przeszukiwanie każdego genomu odbywa się z wykorzystaniem pliku queries.fna zawierającego reprezentatywne 
 sekwencje wszystkich poszukiwanych fragmentów 7 genów i częściowa agregacja plików po 
@@ -235,7 +235,7 @@ nextflow run main.nf \
 |-----------------------------|---------------------------------------------|
 | `results/merged/merged.tsv`  | ST i połączona sekwencja alleli dla genomów  |
 | `results/tree/tree.newick`   | drzewo filogenetyczne w formacie Newick      |
-| `results/tree/tree.png`      | wizualizacja drzewa z liczbą genomów na ST  |
+| `results/tree/tree.png`      | wizualizacja drzewa                          |
 
 Wyniki końcowe publikowane są w dwóch osobnych podkatalogach
 katalogu `results/`: `merged/` oraz `tree/`.
