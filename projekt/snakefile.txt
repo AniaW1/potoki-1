@@ -1,0 +1,26 @@
+import csv
+
+organisms = []
+with open('input/data_id.tsv') as f:
+    for row in csv.DictReader(f, delimiter='\t'):
+        organisms.append(row['organism'])
+        
+        rule all:
+    input:
+        expand('output/proteomes/{organism}.tsv', organism=organisms)
+
+rule download:
+    input: 
+        'input/data_id.tsv'
+    output: 
+        'output/proteomes/{organism}.tsv'
+    log: 
+        'log/download/{organism}.log'
+
+    shell:
+        '''
+            scripts/download.py --input {input} \
+                              --output {output} \
+                              --organism {wildcards.organism} \
+                                > {log} 2>&1
+        '''
